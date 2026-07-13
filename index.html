@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مطعم الذوق - تجربة طعام فاخرة تجمع بين الأصالة والابتكار">
+    <title>مطعم الذوق | تجربة طعام فاخرة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">مطعم الذوق</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">من نحن</a></li>
+                <li><a href="#menu" class="nav-link">القائمة</a></li>
+                <li><a href="#offers" class="nav-link">العروض</a></li>
+                <li><a href="#gallery" class="nav-link">المعرض</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary nav-btn">احجز طاولة</a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <span class="hero-badge">⭐ مطعم مميز منذ 2010</span>
+            <h1 class="hero-title">نكهات أصيلة<br><span>تأسر الحواس</span></h1>
+            <p class="hero-desc">استمتع بتجربة طعام فريدة تجمع بين الوصفات التراثية واللمسة العصرية، في أجواء دافئة وخدمة استثنائية.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">تصفح القائمة</a>
+                <a href="#contact" class="btn btn-outline">احجز الآن</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <strong>15+</strong>
+                    <span>سنة خبرة</span>
+                </div>
+                <div class="stat">
+                    <strong>50+</strong>
+                    <span>طبق مميز</span>
+                </div>
+                <div class="stat">
+                    <strong>10K+</strong>
+                    <span>عميل سعيد</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- من نحن -->
+    <section class="about section" id="about">
+        <div class="container about-grid">
+            <div class="about-images">
+                <div class="about-img main-img"></div>
+                <div class="about-img side-img"></div>
+                <div class="about-experience">
+                    <strong>15</strong>
+                    <span>عاماً من<br>التميز</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">من نحن</span>
+                <h2 class="section-title">قصة شغف بالطعام<br>والضيافة</h2>
+                <p class="section-desc">تأسس مطعم الذوق على يد الشيف أحمد المنصوري، بهدف تقديم تجربة طعام تجمع بين الأصالة العربية واللمسة العالمية. نستخدم مكونات طازجة يومياً من مزارع محلية موثوقة.</p>
+                <ul class="about-features">
+                    <li>
+                        <span class="feature-icon">🌿</span>
+                        <div>
+                            <strong>مكونات طازجة</strong>
+                            <p>نختار أفضل المكونات يومياً</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="feature-icon">👨‍🍳</span>
+                        <div>
+                            <strong>طهاة محترفون</strong>
+                            <p>فريق من أمهر الطهاة العالميين</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="feature-icon">🏆</span>
+                        <div>
+                            <strong>جوائز عالمية</strong>
+                            <p>حاصلون على 5 جوائز طهي</p>
+                        </div>
+                    </li>
+                </ul>
+                <a href="#menu" class="btn btn-primary">اكتشف قائمتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- القائمة -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">قائمة الطعام</span>
+                <h2 class="section-title">أطباقنا المميزة</h2>
+                <p class="section-desc">اختر من بين مجموعة متنوعة من الأطباق المحضرة بعناية فائقة</p>
+            </div>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="appetizers">مقبلات</button>
+                <button class="filter-btn" data-filter="main">أطباق رئيسية</button>
+                <button class="filter-btn" data-filter="grill">مشويات</button>
+                <button class="filter-btn" data-filter="desserts">حلويات</button>
+                <button class="filter-btn" data-filter="drinks">مشروبات</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- مقبلات -->
+                <article class="menu-card" data-category="appetizers">
+                    <div class="menu-card-img img-hummus"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>حمص بالطحينة</h3>
+                            <span class="price">25 ر.س</span>
+                        </div>
+                        <p>حمص كريمي مع طحينة و زيت زيتون وزعتر</p>
+                        <button class="btn btn-sm add-to-cart" data-name="حمص بالطحينة" data-price="25">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="appetizers">
+                    <div class="menu-card-img img-fattoush"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>فتوش</h3>
+                            <span class="price">30 ر.س</span>
+                        </div>
+                        <p>سلطة خضار طازجة مع خبز محمص ودبس الرمان</p>
+                        <button class="btn btn-sm add-to-cart" data-name="فتوش" data-price="30">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="appetizers">
+                    <div class="menu-card-img img-sambousek"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>سمبوسك لحم</h3>
+                            <span class="price">35 ر.س</span>
+                        </div>
+                        <p>6 قطع محشوة باللحم المتبل والبهارات</p>
+                        <button class="btn btn-sm add-to-cart" data-name="سمبوسك لحم" data-price="35">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <!-- أطباق رئيسية -->
+                <article class="menu-card" data-category="main">
+                    <div class="menu-card-img img-kabsa"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>كبسة لحم</h3>
+                            <span class="price">75 ر.س</span>
+                        </div>
+                        <p>أرز بسمتي مع لحم طري وبهارات خاصة</p>
+                        <button class="btn btn-sm add-to-cart" data-name="كبسة لحم" data-price="75">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="main">
+                    <div class="menu-card-img img-mandi"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>مندي دجاج</h3>
+                            <span class="price">65 ر.س</span>
+                        </div>
+                        <p>دجاج مشوي على الفحم مع أرز مندي تقليدي</p>
+                        <button class="btn btn-sm add-to-cart" data-name="مندي دجاج" data-price="65">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="main">
+                    <div class="menu-card-img img-pasta"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>باستا بالكريمة</h3>
+                            <span class="price">55 ر.س</span>
+                        </div>
+                        <p>باستا طازجة بصلصة الكريمة والفطر</p>
+                        <button class="btn btn-sm add-to-cart" data-name="باستا بالكريمة" data-price="55">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <!-- مشويات -->
+                <article class="menu-card" data-category="grill">
+                    <div class="menu-card-img img-kebab"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>كباب مشكل</h3>
+                            <span class="price">85 ر.س</span>
+                        </div>
+                        <p>تشكيلة من الكباب والشيش طاووق</p>
+                        <button class="btn btn-sm add-to-cart" data-name="كباب مشكل" data-price="85">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="grill">
+                    <div class="menu-card-img img-steak"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>ستيك لحم</h3>
+                            <span class="price">120 ر.س</span>
+                        </div>
+                        <p>ستيك لحم بقري مشوي مع صلصة الفلفل</p>
+                        <button class="btn btn-sm add-to-cart" data-name="ستيك لحم" data-price="120">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="grill">
+                    <div class="menu-card-img img-fish"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>سمك مشوي</h3>
+                            <span class="price">95 ر.س</span>
+                        </div>
+                        <p>سمك فيليه مشوي مع أعشاب وليمون</p>
+                        <button class="btn btn-sm add-to-cart" data-name="سمك مشوي" data-price="95">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <!-- حلويات -->
+                <article class="menu-card" data-category="desserts">
+                    <div class="menu-card-img img-kunafa"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>كنافة نابلسية</h3>
+                            <span class="price">40 ر.س</span>
+                        </div>
+                        <p>كنافة طازجة بالجبنة والقطر</p>
+                        <button class="btn btn-sm add-to-cart" data-name="كنافة نابلسية" data-price="40">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="desserts">
+                    <div class="menu-card-img img-umali"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>أم علي</h3>
+                            <span class="price">35 ر.س</span>
+                        </div>
+                        <p>حلوى تقليدية بالمكسرات والحليب</p>
+                        <button class="btn btn-sm add-to-cart" data-name="أم علي" data-price="35">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="desserts">
+                    <div class="menu-card-img img-cheesecake"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>تشيز كيك</h3>
+                            <span class="price">45 ر.س</span>
+                        </div>
+                        <p>تشيز كيك كريمي مع توت طازج</p>
+                        <button class="btn btn-sm add-to-cart" data-name="تشيز كيك" data-price="45">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <!-- مشروبات -->
+                <article class="menu-card" data-category="drinks">
+                    <div class="menu-card-img img-juice"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>عصير طازج</h3>
+                            <span class="price">20 ر.س</span>
+                        </div>
+                        <p>برتقال، مانجو، أو فراولة طازجة</p>
+                        <button class="btn btn-sm add-to-cart" data-name="عصير طازج" data-price="20">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="drinks">
+                    <div class="menu-card-img img-coffee"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>قهوة عربية</h3>
+                            <span class="price">15 ر.س</span>
+                        </div>
+                        <p>قهوة عربية أصيلة مع الهيل</p>
+                        <button class="btn btn-sm add-to-cart" data-name="قهوة عربية" data-price="15">أضف للطلب</button>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="drinks">
+                    <div class="menu-card-img img-mojito"></div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>موهيتو ليمون</h3>
+                            <span class="price">25 ر.س</span>
+                        </div>
+                        <p>موهيتو منعش بالنعناع والليمون</p>
+                        <button class="btn btn-sm add-to-cart" data-name="موهيتو ليمون" data-price="25">أضف للطلب</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- العروض -->
+    <section class="offers section" id="offers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">عروض خاصة</span>
+                <h2 class="section-title">لا تفوت فرصتك</h2>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card featured">
+                    <span class="offer-badge">الأكثر طلباً</span>
+                    <h3>عرض العائلة</h3>
+                    <p class="offer-desc">4 أطباق رئيسية + 4 مقبلات + 4 مشروبات + حلوى</p>
+                    <div class="offer-price">
+                        <span class="old-price">350 ر.س</span>
+                        <span class="new-price">249 ر.س</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">اطلب الآن</a>
+                </div>
+                <div class="offer-card">
+                    <span class="offer-badge">خصم 30%</span>
+                    <h3>غداء الأعمال</h3>
+                    <p class="offer-desc">طبق رئيسي + مقبلات + مشروب — من 12 ظهراً إلى 3 عصراً</p>
+                    <div class="offer-price">
+                        <span class="old-price">90 ر.س</span>
+                        <span class="new-price">63 ر.س</span>
+                    </div>
+                    <a href="#contact" class="btn btn-outline-light">اطلب الآن</a>
+                </div>
+                <div class="offer-card">
+                    <span class="offer-badge">مجاني</span>
+                    <h3>توصيل مجاني</h3>
+                    <p class="offer-desc">توصيل مجاني للطلبات فوق 150 ريال داخل المدينة</p>
+                    <div class="offer-price">
+                        <span class="new-price">150+ ر.س</span>
+                    </div>
+                    <a href="#contact" class="btn btn-outline-light">اطلب الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المعرض -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">معرض الصور</span>
+                <h2 class="section-title">لحظات من مطبخنا</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item g1"></div>
+                <div class="gallery-item g2"></div>
+                <div class="gallery-item g3"></div>
+                <div class="gallery-item g4"></div>
+                <div class="gallery-item g5"></div>
+                <div class="gallery-item g6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- آراء العملاء -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">آراء العملاء</span>
+                <h2 class="section-title">ماذا يقولون عنا</h2>
+            </div>
+            <div class="testimonials-grid">
+                <blockquote class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"أفضل مطعم جربته! الطعام لذيذ والخدمة ممتازة. أنصح الجميع بتجربة الكبسة."</p>
+                    <footer>
+                        <strong>محمد العتيبي</strong>
+                        <span>عميل دائم</span>
+                    </footer>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"أجواء رائعة ومناسبة للعائلات. الأطفال يحبون الحلويات والموظفون ودودون جداً."</p>
+                    <footer>
+                        <strong>سارة الحربي</strong>
+                        <span>زائرة</span>
+                    </footer>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"الستيك كان ممتازاً والأسعار معقولة. سأعود بالتأكيد لتجربة باقي الأطباق."</p>
+                    <footer>
+                        <strong>خالد الدوسري</strong>
+                        <span>عميل جديد</span>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- التواصل والحجز -->
+    <section class="contact section" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">تواصل معنا</span>
+                <h2 class="section-title">احجز طاولتك الآن</h2>
+                <p class="section-desc">نحن في انتظارك لتقديم تجربة طعام لا تُنسى</p>
+
+                <ul class="contact-details">
+                    <li>
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>العنوان</strong>
+                            <p>شارع الملك فهد، حي العليا، الرياض</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>الهاتف</strong>
+                            <p dir="ltr">+966 11 234 5678</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>البريد</strong>
+                            <p>info@aldhoq-restaurant.com</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>ساعات العمل</strong>
+                            <p>يومياً: 11 ص — 12 م</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <form class="contact-form" id="reservationForm">
+                <h3>نموذج الحجز</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الجوال</label>
+                        <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">التاريخ</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">الوقت</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">عدد الأشخاص</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">اختر العدد</option>
+                            <option value="1">1 شخص</option>
+                            <option value="2">2 أشخاص</option>
+                            <option value="3">3 أشخاص</option>
+                            <option value="4">4 أشخاص</option>
+                            <option value="5">5 أشخاص</option>
+                            <option value="6+">6+ أشخاص</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="type">نوع الحجز</label>
+                        <select id="type" name="type" required>
+                            <option value="">اختر النوع</option>
+                            <option value="dine-in">تناول في المطعم</option>
+                            <option value="takeaway">استلام</option>
+                            <option value="delivery">توصيل</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">ملاحظات (اختياري)</label>
+                    <textarea id="message" name="message" rows="3" placeholder="أي طلبات خاصة..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">تأكيد الحجز</button>
+                <p class="form-message" id="formMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">🍽️</span>
+                    <span class="logo-text">مطعم الذوق</span>
+                </a>
+                <p>تجربة طعام فاخرة تجمع بين الأصالة والابتكار منذ عام 2010.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="تويتر">𝕏</a>
+                    <a href="#" aria-label="انستغرام">📷</a>
+                    <a href="#" aria-label="سناب شات">👻</a>
+                    <a href="#" aria-label="تيك توك">🎵</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#menu">القائمة</a></li>
+                    <li><a href="#offers">العروض</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>خدماتنا</h4>
+                <ul>
+                    <li><a href="#contact">حجز طاولة</a></li>
+                    <li><a href="#contact">طلب توصيل</a></li>
+                    <li><a href="#contact">مناسبات خاصة</a></li>
+                    <li><a href="#contact">ولائم جماعية</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>اشترك في نشرتنا</h4>
+                <p>احصل على أحدث العروض والأخبار</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشترك</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 مطعم الذوق. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سلة الطلب -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>🛒 سلة الطلب</h3>
+            <button class="cart-close" id="cartClose" aria-label="إغلاق السلة">&times;</button>
+        </div>
+        <ul class="cart-items" id="cartItems">
+            <li class="cart-empty">السلة فارغة</li>
+        </ul>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>الإجمالي:</span>
+                <strong id="cartTotal">0 ر.س</strong>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">إتمام الطلب</button>
+        </div>
+    </div>
+    <button class="cart-toggle" id="cartToggle" aria-label="فتح السلة">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-top" id="scrollTop" aria-label="العودة للأعلى">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
